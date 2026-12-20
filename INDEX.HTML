@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow | Productivity & Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <div>
+        <h1>TaskFlow</h1>
+        <p class="subtitle">Organize your daily workflow</p>
+      </div>
+      <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">🌙</button>
+    </header>
+
+    <main>
+      <!-- Task Input Form -->
+      <form id="task-form" class="task-form">
+        <input 
+          type="text" 
+          id="task-input" 
+          placeholder="What needs to be done?" 
+          maxlength="100"
+          required 
+        />
+        <select id="priority-select" aria-label="Task Priority">
+          <option value="low">Low Priority</option>
+          <option value="medium" selected>Medium Priority</option>
+          <option value="high">High Priority</option>
+        </select>
+        <button type="submit" class="btn-primary">Add Task</button>
+      </form>
+
+      <!-- Search & Filter Controls -->
+      <section class="controls">
+        <input 
+          type="text" 
+          id="search-input" 
+          placeholder="Search tasks..." 
+          aria-label="Search tasks"
+        />
+        <div class="filter-buttons">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="pending">Pending</button>
+          <button type="button" class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+      </section>
+
+      <!-- Task Counter -->
+      <div class="stats-bar">
+        <span id="task-counter">0 tasks remaining</span>
+        <button id="clear-completed" class="text-btn">Clear Completed</button>
+      </div>
+
+      <!-- Task List -->
+      <ul id="task-list" class="task-list"></ul>
+    </main>
+  </div>
+  <script src="app.js"></script>
+  <script src="tests.js"></script>
+</body>
+</html>
