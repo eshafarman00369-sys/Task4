@@ -26,6 +26,13 @@ TC-05
 	Edge Case	Wrap 100-character continuous text without overflow	PASS
 TC-06
 	UI / Responsive	Adapt layout cleanly on 375px mobile screen width	PASS
+	---
+
+ Task 5: Deployment & Production
+ Live Production Link: https://task4-six-gamma.vercel.app
+- **Deployment Platform:** Vercel
+- **CI/CD & Monitoring:** Automated GitHub-to-Vercel deployment pipeline configured, build logs verified, and live production environment tested.
+
 
 
 How to Run the Automated Tests
